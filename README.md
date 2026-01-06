@@ -151,7 +151,7 @@ El proyecto está configurado para desplegarse automáticamente en GitHub Pages.
    - El proyecto se desplegará automáticamente
 
 3. **Tu sitio estará disponible en:**
-   - `https://maximogamba.github.io/Panel-de-control-demo/`
+   - `https://maximogamba.github.io/Panel-de-Control/`
 
 ### Deploy Manual
 
@@ -167,9 +167,10 @@ npm run deploy
 
 ### Notas Importantes
 
-- El proyecto está configurado con el base path `/Panel-de-control-demo/`
+- El proyecto está configurado con el base path `/Panel-de-Control/`
 - Las rutas funcionan correctamente gracias a la configuración de `basename` en React Router
 - El workflow de GitHub Actions se ejecuta automáticamente en cada push a `main`
+- **Repositorio:** https://github.com/MaximoGamba/Panel-de-Control
 
 ## 📝 Notas
 

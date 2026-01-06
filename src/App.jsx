@@ -23,7 +23,7 @@ function App() {
   return (
     <ThemeProvider>
       <ToastProvider>
-        <Router basename="/Panel-de-control-demo">
+        <Router basename="/Panel-de-Control">
           <Routes>
         <Route
           path="/login"
